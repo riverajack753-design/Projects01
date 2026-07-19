@@ -1,292 +1,234 @@
-body {
-    min-height: 100vh;
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Play:wght@400;700&display=swap');
+
+main{
+	max-width: 1000%;
+	margin-left: 30px;
+	margin-right: 30px;
+	padding: 10px;
+}
+
+footer{
+	max-width: 1000px;
+	margin: 30px auto;
+	padding: 10px;
+	font-style: italic;
+	text-align: center;
+}
+
+Header{
+	background: linear-gradient(155deg, #3018e7 19%, #583de1 76%);
+	color:#FFFFFF;
+	text-align: center;
+	padding: 20px;
+}
+Header h1{
+	line-height: 200%;
+	margin: 0;
+	color: white;
+	
+}
+nav{
+	font-weight: Bold;
+	background: linear-gradient(to right, #3399ff 0%, #00ff00 100%);
+	text-align: center;
+	line-height: 200%;
+	border-top: 5px solid linear-gradient(to right, #3399ff 0%, #00ff00 100%);
+	border-bottom: 5px solid linear-gradient(to right, #3399ff 0%, #00ff00 100%);
+}
+
+
+body{
+	background-color:#FFFFFF;
+	font-family: "Open Sans", sans-serif;
+	margin: 0;
+}
+h1,h2,h3{
+	font-family: "Play", sans-serif;
+	color: #9966ff;
+}
+
+logo{
+	max-width: 100%;
+	height: auto;
+	padding-top: 15px;
+}
+
+nav a{
+	text-decoration: none;
+}
+
+.home-hero{
+	background-image: url(images/hero-image.jpg);
+	height: 300px;
+	background-size: cover;
+	background-position: top center;
+}
+
+.home-hero h1{
+	color: white;
+	text-shadow: 2px 2px 2px black;
+	text-align: center;
+	padding-top: 115px;
+	font-size: 3em;
+	font-weight: normal;
+	margin: 0;
+}
+
+h1 {
+    font-size: 3.5em;
+    margin: 0;
+}
+
+
+h2 {
+    border-bottom: 2px solid #1C2995;
     display: flex;
-    flex-direction: column;
-    background: url(images/pickaxe.png) no-repeat center / contain;
+    padding: 5px;
+    font-size: 2em;
+    font-weight: 100;
 }
 
-body > header > img {
-    height: 8rem;
+
+h3 {
+    font-size: 1.7em;
 }
 
-main {
-    flex: 1;
+.logo{
+	max-width: 100%;
+	height: auto;
+	padding-top: 15px;
 }
 
-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-right: 4rem;
-    margin-bottom: 4rem;
+.logo:hover{
+	opacity: 0.8;
 }
 
 nav ul {
-    display: flex;
-    list-style: none;
-    gap: 1rem;
-    align-items: center;
-    padding-top: 1rem;
-    padding-right: 1rem;
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
 }
 
-nav li {
-    font-weight: 400;
-    font-size: 0.8rem;
-    font-family: "Press Start 2P", system-ui;
+nav li{
+	display: inline;
+	padding: 10px;
 }
 
-nav {
-    border: 4px solid black;
+nav a:link{
+	color: white;
 }
 
-nav a {
-    color: black;
-    text-decoration: none;
+nav a:visited{
+	color: whitw;
 }
 
-nav a:hover {
-    color: gray;
+nav a:hover{
+	color: #ff0000;
 }
 
-nav a.active {
-    background: linear-gradient(-90deg, rgb(172, 172, 27), blue, red);
-    color: transparent;
-    background-clip: text;
-    border-bottom: 3px solid red;
+nav a:active{
+	color: #00ffff;
 }
 
-/* inspiration and some code used from https://www.youtube.com/shorts/ZFchIyUUECA */
-.minecraft-btn {
-    font-family: "Press Start 2P", system-ui;
-    font-size: 0.7rem;
-    background-color: #4CAF50;
-    color: white;
-    border: 4px solid #222;
-    padding: 1rem;
-    box-shadow:
-        inset -4px -4px 0 #2e7d32,
-        inset 4px 4px 0 #8bc34a;
-    cursor: pointer;
+.float-right{
+	max-width: 40%;
+	height: auto;
+	box-shadow: black 8px 8px 8px 0;
+	border: white solid 4px;
+	border-radius: auto;
+	float: right;
+	margin: 30px 30px 30px 0;
+}
+ 
+ .float-left{
+ 	max-width: 40%;
+	height: auto;
+	box-shadow: black 6px 6px 6px 0;
+	border: white solid 4px;
+	border-radius: auto;
+	float: left;
+	margin: 30px 30px 30px 0;
+ }
+
+.text-box{
+	float: right;
+	max-width: 40%;
+	height: auto;
+	margin-top: 10px 20px 20px 0;
+	margin-bottom: 10px 20px 20px 0;
+	background-color:#1C2995;
+	border-radius: auto;
+	padding: 30px;
+	color: white;
+
 }
 
-.minecraft-btn:hover {
-    background-color: #66bb6a;
-    transform: translateY(-2px);
+#linebar{color: white;
+	margin: 0;
+	font-family: "Play", sans-serif;
 }
 
-.minecraft-btn:active {
-    transform: translateY(2px);
-    box-shadow:
-        inset 4px 4px 0 #2e7d32;
+.text-box h2{
+	color: white;
+	font-size: 1.5em;
 }
 
-.about-me {
-    display: flex;
-    align-items: center;
-    padding: 4rem;
-    border: 4px solid black;
-    background-color: rgb(255, 246, 119);
+a.button-design{
+	color: white;
+	border-radius: 3px;
+	text-decoration: none;
+	padding: 8px 25px;
+	font-weight: Bold;
+}
+a.button-design:link{
+	background-color: #ff0000; 
+}
+a.button-design:hover{
+	background-color: #00ffff;
 }
 
-h1, h2, h3 {
-    font-family: "Press Start 2P", system-ui
+@media only screen and (max-width: 1024px){
+	h1{
+		font-size: 2.5em;
+	}
+	h2{
+		font-size: 1.5em;
+	}
+	h3{
+		font-size: 1.3em;
+	}
+	main,
+	footer{
+		width: 90%;
+	}
+}
+@media only screen and (max-width: 768px){
+	h1{
+		font-size: 2em;
+	}
+	.home-hero{
+		height: 125px;
+		font-size: 1.5em;
+		padding-top: 45px;
+	}
+	.home-hero h1{
+		height: 125px;
+		font-size: 1.5px;
+		padding-top: 45px;
+	}
+.float-right,
+.float-left{
+	display: none;
 }
 
-p {
-    font-family: "Press Start 2P", system-ui;
-    color: rgb(75, 75, 75);
+.text-box{
+	float: none;
+	max-width: 100%;
+	display: block;
+}
+nav ul{
+	padding: 0;
+	margin: 0;
 }
 
-.jack {
-    display: flex;
-    justify-content: flex-end;
-}
 
-.jack > img {
-    width: 80%;
-    border: 4px solid black;
-}
-
-.icon {
-    margin-top: 4rem;
-    margin-bottom: 4rem;
-    display: flex;
-    border: 4px solid black;
-    background-color: #fd6866;
-    padding: 1.4rem;
-}
-
-.abc {
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    text-align: center;
-}
-
-.abc > h2 {
-    font-size: 1.6rem;
-}
-
-svg {
-    width: 4rem;
-}
-
-/* Gallery section */
-.gallery {
-    background-color: #66adff;
-    border: 4px solid black;
-    margin-bottom: 4rem;
-    padding: 1rem;
-}
-
-#house-img {
-    width: 100%;
-    border: 4px solid black;
-}
-
-#painting-img {
-    width: 100%;
-    border: 4px solid black;
-}
-
-/* Footer section */
-footer {
-    background-color: black;
-    color: white;
-    padding: 1rem;
-}
-
-footer h3 {
-    font-size: 1.4rem;
-}
-
-footer p {
-    color: rgba(255, 255, 255, 0.808);
-    font-size: 0.8rem;
-}
-
-.contact-box {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 1rem;
-}
-
-.contact-box svg {
-    filter: brightness(0) saturate(100%) invert(20%) sepia(53%) saturate(7413%) hue-rotate(8deg) brightness(107%) contrast(103%);;
-}
-
-/* Resume section */
-.resume-wrapper {
-    background-color: white;
-    border: 4px solid black;
-    padding: 1rem;
-    max-width: 800px;
-    margin: 0 auto;
-    margin-bottom: 4rem;
-}
-
-.resume-wrapper h1 {
-    text-align: center;
-}
-
-.resume-wrapper h2 {
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    font-weight: bold;
-    font-size: 1.4rem;
-}
-
-.resume-wrapper li {
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    font-weight: normal;
-    font-size: 1.2rem;
-}
-
-/* Javascript game */
-.game-wrapper {
-    background-color: antiquewhite;
-    padding: 8rem;
-    display: flex;
-    flex-direction: column;
-    border: 4px solid black;
-    gap: 2rem;
-}
-
-/* Projects section */
-.projects {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-    margin-bottom: 4rem;
-    background-color: antiquewhite;
-    padding: 1.5rem;
-    border: 4px solid black;
-}
-
-.projects > h1 {
-    text-align: center;
-}
-
-.project-card {
-    background-color: rgb(182, 181, 181);
-    border: 4px solid black;
-    padding: 1.5rem;
-    height: 100%;
-    text-align: center;
-}
-
-.project-card img {
-    width: 100%;
-    border: 3px solid black;
-    margin-bottom: 1rem;
-}
-
-.project-card h2 {
-    font-size: 1.2rem;
-}
-
-.project-card p {
-    font-size: 0.7rem;
-}
-
-@media (max-width: 768px) {
-    header {
-        display: flex;
-        flex-direction: column;
-        margin: 0;
-        margin-bottom: 4rem;
-    }
-
-    .jack {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-direction: column;
-    }
-
-    .jack > img {
-        margin-top: 1rem;
-        width: 60%;
-    }
-
-    .resume-wrapper {
-        margin: 1rem;
-    }
-
-    #painting-img {
-        margin-top: 1rem;
-    }
-
-    canvas {
-        width: 20rem;
-        height: 20rem;
-    }
-}
-
-@media (max-width: 368px) {
-    ul {
-        display: flex;
-        flex-direction: column;
-    }
-}
